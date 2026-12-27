@@ -1,0 +1,6 @@
+{
+  "name": "Midsayap Pasada",
+  "description": "Motorcycle ride-hailing and delivery platform for Midsayap, North Cotabato with passenger booking, rider dispatch, and admin operations.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
